@@ -174,7 +174,8 @@ def main():
         if k > 40:
             centrado(d, 660, "Python · datos inventados · código abierto", peq, GRIS)
             centrado(d, 720, "github.com/MingosGit/facturas-a-excel", fuente("Medium", 30), AZUL)
-            centrado(d, 860, "@josecrub", fuente("Bold", 44), TEXTO)
+            centrado(d, 830, "josecrub.com", fuente("Bold", 44), TEXTO)
+            centrado(d, 895, "josecandonrubio@gmail.com", fuente("Medium", 32), GRIS)
         frames.append(im)
 
     salida = RAIZ / "demo"
